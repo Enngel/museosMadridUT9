@@ -2,7 +2,7 @@
 
 Aplicación web de consulta construida con Spring Boot y MongoDB que muestra los **Museos de Madrid** del Ayuntamiento de Madrid.
 
-> **Autor:** Engel Nieves Pineda  
+> **Autor:** Enngel_0  
 > **Asignatura:** Programación · UT9-RA8 · C.F.G.S DAW  
 > **Fuente de datos:** [Portal de Datos Abiertos del Ayuntamiento de Madrid](https://datos.madrid.es)
 
